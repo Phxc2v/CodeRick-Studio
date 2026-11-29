@@ -1,0 +1,25 @@
+CodeRick Studio
+Copyright (c) 2026 CodeRick. All rights reserved.
+
+Proprietary software. The program and its files published in this repository and its releases may be downloaded,
+installed and used. Copying for redistribution, selling, modifying, decompiling or disassembling them is not
+permitted without written permission of the copyright holder, except where applicable law allows it.
+
+The program is provided "as is", without warranty of any kind, express or implied. In no event shall the copyright
+holder be liable for any claim, damages or other liability arising from the use of the program.
+
+Open-source components used by the program keep their own licences; see THIRD-PARTY-NOTICES.md.
+
+---
+
+CodeRick Studio
+© 2026 CodeRick. Все права защищены.
+
+Проприетарная программа. Программу и её файлы, опубликованные в этом репозитории и его выпусках, можно скачивать,
+устанавливать и использовать. Копирование для распространения, продажа, изменение, декомпиляция и дизассемблирование
+без письменного разрешения правообладателя не допускаются, кроме случаев, прямо разрешённых законом.
+
+Программа предоставляется «как есть», без каких-либо гарантий. Правообладатель не несёт ответственности за любые
+претензии, убытки и иные последствия использования программы.
+
+Открытые компоненты, которые использует программа, распространяются по своим лицензиям; см. THIRD-PARTY-NOTICES.md.
