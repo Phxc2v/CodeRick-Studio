@@ -2,43 +2,48 @@
 
 [English](README.md) · **Русский** · [Главная страница](https://github.com/Phxc2v/CodeRick-Studio/blob/main/README.ru.md)
 
-**Версия сейчас: 0.1.13** (2026-11-26) — Windows 10 / 11, 64-бит.
+**Версия сейчас: 1.2.2.7** (2026-12-03) — Windows 10 / 11, 64-бит.
 
 ## Что скачать
 
 | Файл | Что это |
 |---|---|
-| [`CodeRickStudio-0.1.13-setup.exe`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v0.1.13/CodeRickStudio-0.1.13-setup.exe) | **Установщик — рекомендуется.** ~93 МБ, ffmpeg внутри. |
-| [`CodeRickStudio-0.1.13-setup.exe.sha256`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v0.1.13/CodeRickStudio-0.1.13-setup.exe.sha256) | Контрольная сумма SHA-256 установщика. |
-| [`CodeRickStudio-0.1.13-win-x64-portable.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v0.1.13/CodeRickStudio-0.1.13-win-x64-portable.zip) | Переносная версия — распаковать и запустить, ничего не устанавливается. ~70 МБ. |
-| [`CodeRickStudio-0.1.13-win-x64-portable.zip.sig`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v0.1.13/CodeRickStudio-0.1.13-win-x64-portable.zip.sig) | Файл подписи переносной версии. |
+| [`CodeRickStudio-1.2.2.7-setup.exe`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-setup.exe) | **Установщик — рекомендуется.** ~146 МБ, ffmpeg внутри. |
+| [`CodeRickStudio-1.2.2.7-setup.exe.sha256`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-setup.exe.sha256) | Контрольная сумма SHA-256 установщика. |
+| [`CodeRickStudio-1.2.2.7-win-x64-portable.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-win-x64-portable.zip) | Переносная версия — распаковать и запустить, ничего не устанавливается. ~120 МБ. |
+| [`CodeRickStudio-1.2.2.7-win-x64-portable.zip.sig`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-win-x64-portable.zip.sig) | Файл подписи переносной версии. |
 
-Все файлы и описание выпуска: [v0.1.13](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v0.1.13).
+Все файлы и описание выпуска: [v1.2.2.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.2.7).
+Остальные файлы выпуска (`chunked-latest.json`, `manifest.json`, `files.bin` и другие) программа берёт для своих
+обновлений — скачивать их не нужно.
 
 ## Установка
 
-1. Запустите `CodeRickStudio-0.1.13-setup.exe`.
+1. Запустите `CodeRickStudio-1.2.2.7-setup.exe`.
 2. Если Windows покажет *«Система Windows защитила ваш компьютер»* (установщик не подписан цифровой подписью), нажмите
    **Подробнее → Выполнить в любом случае**.
-3. Программа ставится в папку пользователя **без прав администратора**, ярлык появляется в меню «Пуск» (ярлык на
+3. Выберите нужные функции: «Все функции», «Только видео», «Запись экрана и скриншоты», «Только звук» или свой выбор.
+   Передумали — потом в *Плагины → «Добавить или убрать функции…»*.
+4. Программа ставится в папку пользователя **без прав администратора**, ярлык появляется в меню «Пуск» (ярлык на
    рабочем столе — по желанию).
-4. При первом запуске выберите язык интерфейса и папку для ваших работ.
+5. При первом запуске выберите язык интерфейса и папку для ваших работ.
 
 Удалить программу: Windows *Параметры → Приложения → CodeRick Studio → Удалить*. Папка с вашими работами не удаляется.
 
 ## Переносная версия
 
 Распакуйте zip в любую папку и запустите `CodeRickStudio.exe`. Папки `app`, `lang` и `help` должны лежать рядом с ним.
-При первом запуске переносная версия сама скачает ffmpeg (архив сверяется по контрольной сумме перед распаковкой).
+При первом запуске окно «Что вам нужно?» спросит, какие функции поставить; то, что им нужно (например, ffmpeg),
+скачается и сверится по контрольной сумме.
 
 ## Проверить скачанный файл
 
 ```powershell
-Get-FileHash .\CodeRickStudio-0.1.13-setup.exe -Algorithm SHA256
-# 72d2e80eab49f67a6a4c03fbdcb4851739861bfafd9e2c1de25f3c5d1d6d23c6
+Get-FileHash .\CodeRickStudio-1.2.2.7-setup.exe -Algorithm SHA256
+# 36d789839ec684b1b9bfdc25640306ec33e3fefeec349cfd6fc8d128eeb94285
 
-Get-FileHash .\CodeRickStudio-0.1.13-win-x64-portable.zip -Algorithm SHA256
-# 69d66234960a447a97638ebe51b2487c5aec15d407f703036f4d9abc0b292429
+Get-FileHash .\CodeRickStudio-1.2.2.7-win-x64-portable.zip -Algorithm SHA256
+# 35f4e15fbd99d31aca7b00908c640776684535b56d4457c4a57e9ceb239836a4
 ```
 
 ## Требования
@@ -46,12 +51,13 @@ Get-FileHash .\CodeRickStudio-0.1.13-win-x64-portable.zip -Algorithm SHA256
 - Windows 10 (версия 1809 или новее) или Windows 11, 64-бит (x64).
 - Видеокарта не обязательна; если она есть (NVIDIA, Intel или AMD, отдельная или встроенная), видео кодируется на ней
   быстрее.
-- Интернет нужен только для обновлений и разовой загрузки моделей распознавания речи (около 420 МБ) и перевода.
+- Интернет нужен только для обновлений, дополнений из Магазина и моделей, которые вы сами решите скачать.
 
 ## Обновления
 
 Установленная программа сама сообщает о новой версии и ставит её только по нажатию (*Настройки → Обновления*, ветки
-«Релиз» и «Бета»). Там же любое обновление можно откатить: «Вернуться на версию…».
+«Релиз» и «Бета»). Качаются только изменившиеся части, каждое обновление проверяется подписью. Там же любое обновление
+можно откатить: «Вернуться на версию…».
 
 ## Где программа хранит данные
 
