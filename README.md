@@ -135,6 +135,7 @@ own, and only the changed ones are downloaded.
 | Add-on | What it does |
 |---|---|
 | **Chroma key** | Removes a green, blue or any even backdrop, or cuts out a person or an object by a click; a video with transparency or over another background. |
+| **Voice-over** | Text or subtitles read aloud in a natural voice right on the computer: ten voices in Russian and English, your own voice mixes, stress marks and a pronunciation dictionary; "Read aloud" in the text editor, "Voice the subtitles" in the video editor. |
 | **Clean sound** | Noise reduction (fan, street, hum, hiss) and "Isolate voice". |
 | **Video: scenes, smoothness, beat** | Exact scene cuts, clips laid out on the beat of the music, smooth slow motion and 60 frames per second. |
 | **Text from picture** | Reads the text of screenshots, photos, documents and slides. |
@@ -328,7 +329,7 @@ The first release since 0.1.13 — the biggest changes:
   tools and updates.
 - **Add-on Store.** Add-ons by section with screenshots and a page each; install and remove without a restart; only
   changed add-ons are downloaded when they update.
-- **New tools:** Shorts (vertical videos that follow a face or the mouse), Chroma key, Game recording,
+- **New tools:** Shorts (vertical videos that follow a face or the mouse), Chroma key, Game recording, Voice-over,
   voice typing into any program, "Hide area" and "Find secrets…" for screen videos, Passwords, Download video, FTP,
   Mail, smart search, text from picture, People.
 - **Simpler editors.** The picture and the strip fill the page, settings slide over it, saving is one window with the
