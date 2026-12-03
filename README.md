@@ -15,20 +15,24 @@
 <p align="center">
   <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Phxc2v/CodeRick-Studio?label=release&color=4F8CFF"></a>
   <img alt="Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-4F8CFF">
-  <img alt="Languages" src="https://img.shields.io/badge/interface-English%20%7C%20Русский-6A7DFF">
+  <img alt="Linux x64" src="https://img.shields.io/badge/Linux-x64-4F8CFF">
+  <img alt="macOS Apple Silicon" src="https://img.shields.io/badge/macOS-Apple%20Silicon-4F8CFF">
+  <img alt="Languages" src="https://img.shields.io/badge/interface-EN%20%7C%20RU%20%7C%20DE%20%7C%20FR%20%7C%20ES%20%7C%20ZH-6A7DFF">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/download/v0.1.13/CodeRickStudio-0.1.13-setup.exe"><b>Download for Windows (setup, ~93 MB)</b></a>
+  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-setup.exe"><b>Download for Windows (setup, ~146 MB)</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v0.1.13">All files of 0.1.13</a>
+  <a href="#download">Linux and macOS</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.2.7">All files of 1.2.2.7</a>
 </p>
 
 <p align="center">
   <img src="assets/screenshots/en/01-home.png" alt="CodeRick Studio — the main window" width="900">
 </p>
 
-**CodeRick Studio** is a Windows app with a set of tools for video, audio, the screen, pictures, text and 3D.
+**CodeRick Studio** is an app for Windows, Linux and macOS with a set of tools for video, audio, the screen, pictures, text and 3D.
 Every tool opens in its own tab in one window, and any tab can be moved out into a separate window — for example,
 onto a second monitor. Everything happens **on your computer**: files are not uploaded anywhere, and a video card is
 not required. If there is one (NVIDIA, Intel or AMD, dedicated or integrated), video is encoded on it faster; if that
@@ -39,20 +43,21 @@ the next tool — record the screen, trim it, build a video, translate the subti
 
 - **On your computer.** The internet is only needed for updates and a one-time download of the speech recognition
   and translation models.
-- **Originals are never touched.** The source file is never overwritten; deleting always goes to the Windows Recycle
-  Bin, after a question.
+- **Originals are never touched.** The source file is never overwritten; deleting always goes to the Recycle Bin
+  (Trash), after a question.
 - **Full quality.** Screenshots keep every real pixel of the screen as PNG; video trimming can work without
   re-encoding.
 - **Work is not lost.** Markings and projects save themselves after every action; undo (Ctrl+Z) keeps working even
   after a restart.
 
-**Current version: 0.1.13** (2026-11-26) — [what's new](#whats-new-in-0113).
+**Current version: 1.2.2.7** (2026-12-03) — [what's new](#whats-new-in-1227).
 
 ---
 
 ## Contents
 
-- [Tools](#tools) — [Video](#video) · [Audio](#audio) · [Screen](#screen) · [Images](#images) · [Text](#text) · [3D](#3d) · [Files and comfort](#files-and-comfort)
+- [Tools](#tools) — [Video](#video) · [Audio](#audio) · [Screen](#screen) · [Images](#images) · [Text](#text) · [3D](#3d) · [Add-ons from the Store](#add-ons-from-the-store) · [Files and comfort](#files-and-comfort)
+- [What's new in 1.2.2.7](#whats-new-in-1227)
 - [Screenshots](#screenshots)
 - [Download](#download)
 - [Install and first start](#install-and-first-start)
@@ -72,6 +77,8 @@ the next tool — record the screen, trim it, build a video, translate the subti
 |---|---|
 | **Video editor** | Build a video from clips, photos, music and titles on tracks: titles, two video tracks, sound and music; a filmstrip and a sound "wave" on clips. Cut with the blade, move and trim clips with the mouse, snapping. Picture-in-picture moved and resized right on the preview. "Cut pauses" removes silence longer than 0.7 s in one action. Four kinds of titles. Export to MP4 with loudness levelling (−14 LUFS for social media, −16 podcasts, −23 TV and more); the project saves itself. |
 | **Trim video** | Remove slips, pauses and everything extra: as many cuts as you like with the mouse on the strip, "Cut marked" / "Keep marked" always on screen. **"Fast, no re-encoding"** — seconds even for an hour-long video, quality unchanged, every audio and subtitle track kept. Automatic pause detection, rotation, aspect ratios 16:9, 9:16 (Shorts / Reels / TikTok), 1:1, volume, fades, your own music that ducks under the voice. Each piece can be saved as a separate video. |
+| **Shorts** | Vertical 9:16 videos for Shorts, Reels and TikTok from a long one — one per marked piece or the whole video. The frame follows a face, the mouse pointer of a screen recording, stays in the centre or where you put it; edges cut off or a blurred background. |
+| **Hide area and find secrets** | In Trim video and the Video editor: draw around an address, a password or an e-mail — in the saved video it is covered for good with a mosaic, a blur or a colour, and can follow the place. "Find secrets…" looks through the video by itself and shows addresses, e-mails, phone and card numbers. |
 | **GIF and frames** | A short piece of video as a GIF for a chat or a website: pick the piece on the strip of frames, see it in the player right away; width and frame rate with a hint of the file size. |
 | **Audio from video** | The audio track of a video in one click: MP3, M4A (AAC), WAV, FLAC; 5.1 surround stays 5.1 in M4A. |
 | **Loudness levelling** | Make all your videos equally loud: −14 LUFS (YouTube, social media), −16 (podcasts), −19 (audiobooks), −21 (music), −23 (TV, EBU R128) or your own. Measures first, then adjusts precisely; peaks no higher than −2 dBTP; video is not re-encoded. |
@@ -82,6 +89,7 @@ the next tool — record the screen, trim it, build a video, translate the subti
 |---|---|
 | **Voice recorder** | Speak — the text appears by itself. Recording with a level meter, pause and continue; "Text as you speak"; "Who speaks" — meeting notes by person, with names you type in. Text from any recording or video. Each phrase straight to the clipboard. M4A, MP3, OGG, WAV. |
 | **Speech to text** | Text from any video or recording, about 100 languages; the language is detected by itself. "Who speaks" with the time of each line, subtitles in .srt and .vtt, translation right under the text. Models download once, then everything works offline. |
+| **Voice typing in any program** | Hold Right Ctrl (Right Option on a Mac), speak, release — the text appears where the cursor is: a messenger, a letter, a document. "Um", "uh" and repeats go away; numbers, dates and e-mails are written as signs. A password field never gets the text. |
 | **Audio montage** | Voice, music and effects on up to 12 tracks; drag files from Explorer. Cut and move pieces with the mouse, volume with a line, fades with handles, solo and mute, undo for every step. Save as WAV (24-bit), MP3, FLAC, OGG with loudness levelling. |
 
 ### Screen
@@ -90,6 +98,7 @@ the next tool — record the screen, trim it, build a video, translate the subti
 |---|---|
 | **Screenshots** | An area (Ctrl+Alt+S) or the whole screen (Ctrl+Alt+A) from any program, even when the window is in the tray. Arrows, frames, ovals, highlighter, pencil, text, "Pixelate" for passwords and faces. Every real pixel of the screen as lossless PNG, also at Windows scaling of 125–200 %. Copied to the clipboard right away. |
 | **Screen recording** | A monitor, a window or an area — with computer sound and microphone. Live preview with a red frame and sound meters, 3-2-1 countdown, pause, hotkeys. 30 or 60 fps, MP4 or MKV, "as on screen", 1080p or 720p; "Maximum (sharp text)" mode; microphone noise suppression. A finished recording goes to the video editor with one button. |
+| **Game recording** | Records games without losing frames, the game sound and the microphone on separate tracks, replay of the last 30 s – 5 min with one key, keys that work right in the game, a small badge over the game that never gets into the video. |
 
 ### Images
 
@@ -117,15 +126,39 @@ the next tool — record the screen, trim it, build a video, translate the subti
 | **Turntable video** | The model spins for a portfolio or a shop: 2–30 seconds, 720p to 4K, vertical 1080 × 1920; MP4, WebM with transparency, GIF. |
 | **Prepare for 3D printing** | Real size in mm on the bed of popular printers or your own, overhangs and thin walls in colour, volume, weight and filament length for PLA, PETG, ABS; "Fix for printing", "Lay flat"; STL or 3MF. |
 
+### Add-ons from the Store
+
+The **Store** button at the bottom of the left bar lists add-ons by section, with screenshots, size and a page each.
+"Install" puts one in at once, without a restart; "Remove" sends its files to the Recycle Bin. Add-ons update on their
+own, and only the changed ones are downloaded.
+
+| Add-on | What it does |
+|---|---|
+| **Chroma key** | Removes a green, blue or any even backdrop, or cuts out a person or an object by a click; a video with transparency or over another background. |
+| **Clean sound** | Noise reduction (fan, street, hum, hiss) and "Isolate voice". |
+| **Video: scenes, smoothness, beat** | Exact scene cuts, clips laid out on the beat of the music, smooth slow motion and 60 frames per second. |
+| **Text from picture** | Reads the text of screenshots, photos, documents and slides. |
+| **Smart photo tools** | Remove the background or an object, enlarge ×2 sharp, portrait blur, "3D photo". |
+| **People** | Puts the photos of one person together (only after you switch it on, nothing leaves the computer); blur faces except the chosen ones. |
+| **Smart search** | Search by meaning in any language; pictures and videos found by what is on them. |
+| **3D models, QR code, Find duplicates** | The 3D tools, QR codes and the duplicate finder described above. |
+| **Download video** | Videos from YouTube, Rutube, VK Video, TikTok and other sites, with a queue. |
+| **FTP, Mail** | FTP / FTPS / SFTP servers in two panes; several mailboxes with drafts and attachments; passwords stay in "Passwords". |
+| **AI connections, AI assistant** | Connect LM Studio, llama.cpp, Ollama or an internet service with your own key; let an assistant on your computer use the program's tools (off by default, only with an access key). |
+
 ### Files and comfort
 
 - **Library** — all finished files in one works folder, each tool with its own subfolder; thumbnails, search, your own
-  folders, drag-and-drop, "Open in…" any suitable tool.
+  folders, drag-and-drop, "Open in…" any suitable tool. Copy, cut and paste like a file manager, favourites with a
+  star, archives (look inside, unpack, pack zip / 7z / tar.gz with a password).
+- **Passwords** — sites, FTP, mail, keys and notes under one master password, encrypted on this computer; other tools
+  get a record only when you allow it.
 - **File window** — double-click any file and it opens right in the app: video and audio with a player, pictures,
   GIFs, 3D models, subtitles, texts.
 - **Projects** — a switcher in the window title gathers everything made for one job into one folder.
 - **Theme and zoom** — light and dark theme; interface zoom Ctrl+ / Ctrl− / Ctrl+0, a moved-out window has its own.
-- **Languages** — English and Russian; a new language is added with a single file; right-to-left scripts are supported.
+- **Languages** — English, Russian, German, French, Spanish and Chinese (Simplified); a new language is added with a
+  single file; right-to-left scripts are supported.
 - **Data and disk space** — the size of the data folder and of each downloaded model, clearing caches, moving the whole
   data folder to another drive.
 - **F1 help** — a page with pictures about whatever is open right now, in English and Russian.
@@ -170,9 +203,9 @@ the next tool — record the screen, trim it, build a video, translate the subti
 
 | System | Version | Files |
 |---|---|---|
-| **Windows 10 / 11, 64-bit** | **0.1.13** | [Setup](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v0.1.13/CodeRickStudio-0.1.13-setup.exe) (recommended) · [Portable zip](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v0.1.13/CodeRickStudio-0.1.13-win-x64-portable.zip) |
-| Linux | — | no build in this release |
-| macOS | — | no build in this release |
+| **Windows 10 / 11, 64-bit** | **1.2.2.7** | [Setup](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-setup.exe) (recommended, ~146 MB) · [Portable zip](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-win-x64-portable.zip) (~120 MB) |
+| **Linux x64** | **1.2.2.7** | [.deb for Ubuntu 24.04 / Debian 12+](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/coderick-studio_1.2.2.7_amd64.deb) (recommended, ~190 MB) · [.tar.gz for any Linux](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-linux-x64.tar.gz) (~190 MB) |
+| **macOS, Apple Silicon (M1 and newer)** | **1.2.2.7** | [zip with CodeRick Studio.app](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-macos-arm64.zip) (~141 MB) |
 
 All files, checksums and release notes: [Releases](https://github.com/Phxc2v/CodeRick-Studio/releases).
 Per-platform notes are kept in the branches [`windows`](https://github.com/Phxc2v/CodeRick-Studio/tree/windows),
@@ -183,31 +216,66 @@ Per-platform notes are kept in the branches [`windows`](https://github.com/Phxc2
 
 ## Install and first start
 
-**Setup (recommended).** Run `CodeRickStudio-0.1.13-setup.exe`. It installs into your own user folder, **without
-administrator rights**, puts ffmpeg next to the program and adds a Start menu shortcut (a desktop shortcut is
-optional). The app is removed in Windows *Settings → Apps*.
+### Windows
 
-**Portable zip.** Unpack `CodeRickStudio-0.1.13-win-x64-portable.zip` into any folder and start `CodeRickStudio.exe`.
-Keep the `app`, `lang` and `help` folders next to it. The portable copy downloads ffmpeg by itself on first start
-(the archive is checked by its checksum before it is unpacked).
+**Setup (recommended).** Run `CodeRickStudio-1.2.2.7-setup.exe`. It installs into your own user folder, **without
+administrator rights**, puts ffmpeg next to the program and adds a Start menu shortcut (a desktop shortcut is
+optional). It offers "All functions", "Video only", "Screen recording and screenshots", "Sound only" or your own
+choice. The app is removed in Windows *Settings → Apps*.
+
+**Portable zip.** Unpack `CodeRickStudio-1.2.2.7-win-x64-portable.zip` into any folder and start `CodeRickStudio.exe`.
+Keep the `app`, `lang` and `help` folders next to it. At the first start the window "What do you need?" asks which
+functions to set up; what they need (ffmpeg, for example) is downloaded and checked by its checksum.
 
 **Windows SmartScreen.** The setup file is not code-signed, so Windows may show *"Windows protected your PC"*. Click
 **More info → Run anyway**. You can check that the file is exactly the published one by its SHA-256 (listed on the
 release page and in the `.sha256` file):
 
 ```powershell
-Get-FileHash .\CodeRickStudio-0.1.13-setup.exe -Algorithm SHA256
+Get-FileHash .\CodeRickStudio-1.2.2.7-setup.exe -Algorithm SHA256
 ```
 
-**First start.** The app asks for the interface language and where to keep your works (by default
-`C:\Users\<you>\CodeRick Studio`; better not a OneDrive / Dropbox / Google Drive folder — every video would go to the
-cloud). Speech recognition models (about 420 MB) download once in the background; translation models — when needed.
+### Linux
+
+**Package (Ubuntu 24.04 / Debian 12+, recommended)** — installs the program and every library it needs:
+
+```bash
+sudo apt install ./coderick-studio_1.2.2.7_amd64.deb
+```
+
+Start it from the applications menu or with `coderick-studio`; remove with `sudo apt remove coderick-studio`.
+
+**Archive (any Linux with glibc 2.35+, X11 or Wayland)** — nothing is installed:
+
+```bash
+tar -xzf CodeRickStudio-1.2.2.7-linux-x64.tar.gz
+cd CodeRickStudio-1.2.2.7-linux-x64
+./CodeRickStudio
+```
+
+`./install-desktop-entry.sh` adds it to the applications menu. More notes are in the `README.txt` inside and in the
+branch [`linux`](https://github.com/Phxc2v/CodeRick-Studio/tree/linux).
+
+### macOS (Apple Silicon only)
+
+Unzip `CodeRickStudio-1.2.2.7-macos-arm64.zip` and move **CodeRick Studio.app** to *Applications*. The build is
+**not signed by Apple**, so the first time open it with **right-click → Open → Open** (macOS 15 and newer: double-click,
+then *System Settings → Privacy & Security → Open Anyway*). After that it opens with a normal double-click. Macs with an
+Intel processor are not supported. More notes: branch [`macos`](https://github.com/Phxc2v/CodeRick-Studio/tree/macos).
+
+### First start
+
+The app asks for the interface language and where to keep your works (better not a OneDrive / Dropbox / Google Drive
+folder — every video would go to the cloud). Models (speech recognition, translation and others) are downloaded only
+when you ask, in the "Downloads" window with pause and resume.
 
 ---
 
 ## System requirements
 
 - Windows 10 (version 1809 or newer) or Windows 11, 64-bit (x64).
+- Linux x64: Ubuntu 22.04 or newer (or another Linux with glibc 2.35+), X11 or Wayland.
+- macOS on Apple Silicon (M1 and newer).
 - A video card is not required. If there is one (NVIDIA, Intel or AMD, dedicated or integrated), video is encoded on it
   faster.
 - No internet is needed to work. It is needed only for app updates and a one-time download of the speech recognition
@@ -244,22 +312,34 @@ translation and QR code from the clipboard. Hotkeys work from any program and ca
 | Pause recording | Ctrl+Alt+P |
 | Translate from the clipboard | Ctrl+Alt+T |
 | QR code from the clipboard | Ctrl+Alt+Q |
+| Region straight to the clipboard | Ctrl+Alt+Shift+S |
+| Voice typing (hold, speak, release) | Right Ctrl (Right Option on a Mac) |
 | Help for what is open | F1 |
+
+On a Mac the program shortcuts use ⌘ (⌘S, ⌘Z, ⌘Q).
 
 ---
 
-## What's new in 0.1.13
+## What's new in 1.2.2.7
 
-- **"Clean up video" is now part of "Trim video"** with the switch **"Fast, no re-encoding"**: the pieces are copied
-  as they are and joined in seconds, with no quality loss; every sound and subtitle track stays.
-- **"✂ Cut marked" / "✓ Keep marked" is always on screen** in Trim video.
-- **Undo survives closing and restarting** in Trim video, the video editor, audio montage, the photo editor,
-  Screenshots and the text editor.
-- Deleting a marking or a project only asks — the videos, pictures and sound stay.
-- Fixes: the button rows in Trim video and the video editor no longer jump; a GIF is exactly the piece selected on the
-  strip.
+The first release since 0.1.13 — the biggest changes:
 
-Full release notes: [v0.1.13](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v0.1.13).
+- **Linux and macOS.** The same program now runs on Linux (x64) and on Macs with Apple Silicon, with hotkeys, screen
+  tools and updates.
+- **Add-on Store.** Add-ons by section with screenshots and a page each; install and remove without a restart; only
+  changed add-ons are downloaded when they update.
+- **New tools:** Shorts (vertical videos that follow a face or the mouse), Chroma key, Game recording,
+  voice typing into any program, "Hide area" and "Find secrets…" for screen videos, Passwords, Download video, FTP,
+  Mail, smart search, text from picture, People.
+- **Simpler editors.** The picture and the strip fill the page, settings slide over it, saving is one window with the
+  file size shown in advance; spoken words under the sound wave; long videos open with real progress.
+- **Library as a file manager:** copy, cut and paste, favourites, archives with a password, F3 quick view.
+- **Four more interface languages:** German, French, Spanish and Chinese (Simplified).
+- **Reliability:** a failing add-on no longer closes the program, the program checks its own files at every start,
+  faster start, and many fixes — in this version alone over thirty (saving never overwrites files that were already
+  there, no freezes on huge files, no lost words in dictation and more).
+
+Full release notes: [v1.2.2.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.2.7).
 
 ---
 
