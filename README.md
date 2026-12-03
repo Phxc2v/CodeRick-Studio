@@ -4,6 +4,8 @@
 
 **Current version: 1.2.2.7** (2026-12-03) — Windows 10 / 11, 64-bit.
 
+Add-ons such as Chroma key, Voice-over, Clean sound, Text from picture, Download video, FTP and Mail are installed from the Store inside the program.
+
 ## What to download
 
 | File | What it is |
