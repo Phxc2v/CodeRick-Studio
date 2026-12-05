@@ -21,11 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-setup.exe"><b>Download for Windows (setup, ~146 MB)</b></a>
+  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-setup.exe"><b>Download for Windows (setup, ~145 MB)</b></a>
   &nbsp;·&nbsp;
   <a href="#download">Linux and macOS</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.2.7">All files of 1.2.2.7</a>
+  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.3.5">All files of 1.2.3.5</a>
 </p>
 
 <p align="center">
@@ -50,14 +50,14 @@ the next tool — record the screen, trim it, build a video, translate the subti
 - **Work is not lost.** Markings and projects save themselves after every action; undo (Ctrl+Z) keeps working even
   after a restart.
 
-**Current version: 1.2.2.7** (2026-12-03) — [what's new](#whats-new-in-1227).
+**Current version: 1.2.3.5** (2026-12-05) — [what's new](#whats-new-in-1235).
 
 ---
 
 ## Contents
 
 - [Tools](#tools) — [Video](#video) · [Audio](#audio) · [Screen](#screen) · [Images](#images) · [Text](#text) · [3D](#3d) · [Add-ons from the Store](#add-ons-from-the-store) · [Files and comfort](#files-and-comfort)
-- [What's new in 1.2.2.7](#whats-new-in-1227)
+- [What's new in 1.2.3.5](#whats-new-in-1235)
 - [Screenshots](#screenshots)
 - [Download](#download)
 - [Install and first start](#install-and-first-start)
@@ -204,9 +204,9 @@ own, and only the changed ones are downloaded.
 
 | System | Version | Files |
 |---|---|---|
-| **Windows 10 / 11, 64-bit** | **1.2.2.7** | [Setup](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-setup.exe) (recommended, ~146 MB) · [Portable zip](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-win-x64-portable.zip) (~120 MB) |
-| **Linux x64** | **1.2.2.7** | [.deb for Ubuntu 24.04 / Debian 12+](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/coderick-studio_1.2.2.7_amd64.deb) (recommended, ~190 MB) · [.tar.gz for any Linux](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-linux-x64.tar.gz) (~190 MB) |
-| **macOS, Apple Silicon (M1 and newer)** | **1.2.2.7** | [zip with CodeRick Studio.app](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-macos-arm64.zip) (~141 MB) |
+| **Windows 10 / 11, 64-bit** | **1.2.3.5** | [Setup](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-setup.exe) (recommended, ~145 MB) · [Portable zip](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-win-x64-portable.zip) (~120 MB) |
+| **Linux x64** | **1.2.3.5** | [.deb for Ubuntu 24.04 / Debian 12+](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/coderick-studio_1.2.3.5_amd64.deb) (recommended, ~190 MB) · [.tar.gz for any Linux](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-linux-x64.tar.gz) (~190 MB) |
+| **macOS, Apple Silicon (M1 and newer)** | **1.2.3.5** | [zip with CodeRick Studio.app](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-macos-arm64.zip) (~141 MB) |
 
 All files, checksums and release notes: [Releases](https://github.com/Phxc2v/CodeRick-Studio/releases).
 Per-platform notes are kept in the branches [`windows`](https://github.com/Phxc2v/CodeRick-Studio/tree/windows),
@@ -219,12 +219,12 @@ Per-platform notes are kept in the branches [`windows`](https://github.com/Phxc2
 
 ### Windows
 
-**Setup (recommended).** Run `CodeRickStudio-1.2.2.7-setup.exe`. It installs into your own user folder, **without
+**Setup (recommended).** Run `CodeRickStudio-1.2.3.5-setup.exe`. It installs into your own user folder, **without
 administrator rights**, puts ffmpeg next to the program and adds a Start menu shortcut (a desktop shortcut is
 optional). It offers "All functions", "Video only", "Screen recording and screenshots", "Sound only" or your own
 choice. The app is removed in Windows *Settings → Apps*.
 
-**Portable zip.** Unpack `CodeRickStudio-1.2.2.7-win-x64-portable.zip` into any folder and start `CodeRickStudio.exe`.
+**Portable zip.** Unpack `CodeRickStudio-1.2.3.5-win-x64-portable.zip` into any folder and start `CodeRickStudio.exe`.
 Keep the `app`, `lang` and `help` folders next to it. At the first start the window "What do you need?" asks which
 functions to set up; what they need (ffmpeg, for example) is downloaded and checked by its checksum.
 
@@ -233,7 +233,7 @@ functions to set up; what they need (ffmpeg, for example) is downloaded and chec
 release page and in the `.sha256` file):
 
 ```powershell
-Get-FileHash .\CodeRickStudio-1.2.2.7-setup.exe -Algorithm SHA256
+Get-FileHash .\CodeRickStudio-1.2.3.5-setup.exe -Algorithm SHA256
 ```
 
 ### Linux
@@ -241,7 +241,7 @@ Get-FileHash .\CodeRickStudio-1.2.2.7-setup.exe -Algorithm SHA256
 **Package (Ubuntu 24.04 / Debian 12+, recommended)** — installs the program and every library it needs:
 
 ```bash
-sudo apt install ./coderick-studio_1.2.2.7_amd64.deb
+sudo apt install ./coderick-studio_1.2.3.5_amd64.deb
 ```
 
 Start it from the applications menu or with `coderick-studio`; remove with `sudo apt remove coderick-studio`.
@@ -249,8 +249,8 @@ Start it from the applications menu or with `coderick-studio`; remove with `sudo
 **Archive (any Linux with glibc 2.35+, X11 or Wayland)** — nothing is installed:
 
 ```bash
-tar -xzf CodeRickStudio-1.2.2.7-linux-x64.tar.gz
-cd CodeRickStudio-1.2.2.7-linux-x64
+tar -xzf CodeRickStudio-1.2.3.5-linux-x64.tar.gz
+cd CodeRickStudio-1.2.3.5-linux-x64
 ./CodeRickStudio
 ```
 
@@ -259,7 +259,7 @@ branch [`linux`](https://github.com/Phxc2v/CodeRick-Studio/tree/linux).
 
 ### macOS (Apple Silicon only)
 
-Unzip `CodeRickStudio-1.2.2.7-macos-arm64.zip` and move **CodeRick Studio.app** to *Applications*. The build is
+Unzip `CodeRickStudio-1.2.3.5-macos-arm64.zip` and move **CodeRick Studio.app** to *Applications*. The build is
 **not signed by Apple**, so the first time open it with **right-click → Open → Open** (macOS 15 and newer: double-click,
 then *System Settings → Privacy & Security → Open Anyway*). After that it opens with a normal double-click. Macs with an
 Intel processor are not supported. More notes: branch [`macos`](https://github.com/Phxc2v/CodeRick-Studio/tree/macos).
@@ -321,26 +321,24 @@ On a Mac the program shortcuts use ⌘ (⌘S, ⌘Z, ⌘Q).
 
 ---
 
-## What's new in 1.2.2.7
+## What's new in 1.2.3.5
 
-The first release since 0.1.13 — the biggest changes:
+The biggest changes since 1.2.3.5:
 
-- **Linux and macOS.** The same program now runs on Linux (x64) and on Macs with Apple Silicon, with hotkeys, screen
-  tools and updates.
-- **Add-on Store.** Add-ons by section with screenshots and a page each; install and remove without a restart; only
-  changed add-ons are downloaded when they update.
-- **New tools:** Shorts (vertical videos that follow a face or the mouse), Chroma key, Game recording, Voice-over,
-  voice typing into any program, "Hide area" and "Find secrets…" for screen videos, Passwords, Download video, FTP,
-  Mail, smart search, text from picture, People.
-- **Simpler editors.** The picture and the strip fill the page, settings slide over it, saving is one window with the
-  file size shown in advance; spoken words under the sound wave; long videos open with real progress.
-- **Library as a file manager:** copy, cut and paste, favourites, archives with a password, F3 quick view.
-- **Four more interface languages:** German, French, Spanish and Chinese (Simplified).
-- **Reliability:** a failing add-on no longer closes the program, the program checks its own files at every start,
-  faster start, and many fixes — in this version alone over thirty (saving never overwrites files that were already
-  there, no freezes on huge files, no lost words in dictation and more).
+- **Editing like in Premiere Pro and DaVinci Resolve.** The same keys for splitting and trimming, coloured markers on the
+  ruler, In and Out points (build only that part), copying and pasting clips.
+- **Linux and macOS:** updates now really install; screen recording, screenshots, hotkeys and voice typing work on more
+  desktops; on a Mac with a Retina screen the whole screen can be selected; permissions stay after updates.
+- **Passwords:** a recovery key for a forgotten master password, «Forgot the master password?» on the lock screen,
+  confirmation with Windows Hello or Touch ID.
+- **Faster model downloads:** a file comes in several parts at once, an interrupted download continues where it stopped.
+- **Mail:** Gmail tells in advance that it needs an app password; a refused Gmail or Outlook sign-in is explained in
+  plain words.
+- **Release or beta:** choosing the other branch says «Switch to the release …» and really installs that branch's build.
+- **Store:** an add-on is offered as an update only when something in it really changed, and the update says what.
+- **Over a hundred fixes** — memory, voice typing, montage, FTP, Passwords, update window and more.
 
-Full release notes: [v1.2.2.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.2.7).
+Full release notes: [v1.2.3.5](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.3.5).
 
 ---
 
