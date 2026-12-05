@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md) · [Main page](https://github.com/Phxc2v/CodeRick-Studio)
 
-**Current version: 1.2.2.7** (2026-12-03) — macOS on **Apple Silicon only** (M1, M2, M3 and newer). Macs with an
+**Current version: 1.2.3.5** (2026-12-05) — macOS on **Apple Silicon only** (M1, M2, M3 and newer). Macs with an
 Intel processor are not supported.
 
 Add-ons such as Chroma key, Voice-over, Clean sound, Text from picture, Download video, FTP and Mail are installed from the Store inside the program.
@@ -11,9 +11,9 @@ Add-ons such as Chroma key, Voice-over, Clean sound, Text from picture, Download
 
 | File | What it is |
 |---|---|
-| [`CodeRickStudio-1.2.2.7-macos-arm64.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-macos-arm64.zip) | **CodeRick Studio.app** in a zip, ~141 MB, ffmpeg inside. |
+| [`CodeRickStudio-1.2.3.5-macos-arm64.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-macos-arm64.zip) | **CodeRick Studio.app** in a zip, ~141 MB, ffmpeg inside. |
 
-All files and release notes: [v1.2.2.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.2.7).
+All files and release notes: [v1.2.3.5](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.3.5).
 The files starting with `osx-arm64-` are used by the program for its updates — there is no need to download them.
 
 ## Install
@@ -42,7 +42,7 @@ virtual audio device such as BlackHole.
 ## Check the download
 
 ```bash
-shasum -a 256 CodeRickStudio-1.2.2.7-macos-arm64.zip
+shasum -a 256 CodeRickStudio-1.2.3.5-macos-arm64.zip
 # 30d35e7f95e188d900476e556777bca3f9df27e9283cdeb1a7a0e62a1621ea4f
 ```
 

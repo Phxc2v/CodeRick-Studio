@@ -2,7 +2,7 @@
 
 [English](README.md) · **Русский** · [Главная страница](https://github.com/Phxc2v/CodeRick-Studio/blob/main/README.ru.md)
 
-**Версия сейчас: 1.2.2.7** (2026-12-03) — macOS **только на Apple Silicon** (M1, M2, M3 и новее). Маки с процессором
+**Версия сейчас: 1.2.3.5** (2026-12-05) — macOS **только на Apple Silicon** (M1, M2, M3 и новее). Маки с процессором
 Intel не поддерживаются.
 
 Дополнения — Хромакей, Озвучка, Чистый звук, Текст с картинки, Скачать видео, FTP, Почта и другие — ставятся из Магазина внутри программы.
@@ -11,9 +11,9 @@ Intel не поддерживаются.
 
 | Файл | Что это |
 |---|---|
-| [`CodeRickStudio-1.2.2.7-macos-arm64.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-macos-arm64.zip) | **CodeRick Studio.app** в zip, ~141 МБ, ffmpeg внутри. |
+| [`CodeRickStudio-1.2.3.5-macos-arm64.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-macos-arm64.zip) | **CodeRick Studio.app** в zip, ~141 МБ, ffmpeg внутри. |
 
-Все файлы и описание выпуска: [v1.2.2.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.2.7).
+Все файлы и описание выпуска: [v1.2.3.5](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.3.5).
 Файлы, начинающиеся с `osx-arm64-`, программа берёт для своих обновлений — скачивать их не нужно.
 
 ## Установка
@@ -43,7 +43,7 @@ macOS сама спрашивает, когда функции они нужны
 ## Проверить скачанный файл
 
 ```bash
-shasum -a 256 CodeRickStudio-1.2.2.7-macos-arm64.zip
+shasum -a 256 CodeRickStudio-1.2.3.5-macos-arm64.zip
 # 30d35e7f95e188d900476e556777bca3f9df27e9283cdeb1a7a0e62a1621ea4f
 ```
 
