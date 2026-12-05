@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md) · [Main page](https://github.com/Phxc2v/CodeRick-Studio)
 
-**Current version: 1.2.2.7** (2026-12-03) — Linux x64.
+**Current version: 1.2.3.5** (2026-12-05) — Linux x64.
 
 Add-ons such as Chroma key, Voice-over, Clean sound, Text from picture, Download video, FTP and Mail are installed from the Store inside the program.
 
@@ -10,16 +10,16 @@ Add-ons such as Chroma key, Voice-over, Clean sound, Text from picture, Download
 
 | File | What it is |
 |---|---|
-| [`coderick-studio_1.2.2.7_amd64.deb`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/coderick-studio_1.2.2.7_amd64.deb) | **Package for Ubuntu 24.04 / Debian 12+ — recommended.** ~190 MB, installs every library it needs. |
-| [`CodeRickStudio-1.2.2.7-linux-x64.tar.gz`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.2.7/CodeRickStudio-1.2.2.7-linux-x64.tar.gz) | Archive for any Linux — unpack and run, nothing is installed. ~190 MB. |
+| [`coderick-studio_1.2.3.5_amd64.deb`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/coderick-studio_1.2.3.5_amd64.deb) | **Package for Ubuntu 24.04 / Debian 12+ — recommended.** ~190 MB, installs every library it needs. |
+| [`CodeRickStudio-1.2.3.5-linux-x64.tar.gz`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-linux-x64.tar.gz) | Archive for any Linux — unpack and run, nothing is installed. ~190 MB. |
 
-All files and release notes: [v1.2.2.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.2.7).
+All files and release notes: [v1.2.3.5](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.3.5).
 The files starting with `linux-x64-` are used by the program for its updates — there is no need to download them.
 
 ## Package (.deb)
 
 ```bash
-sudo apt install ./coderick-studio_1.2.2.7_amd64.deb
+sudo apt install ./coderick-studio_1.2.3.5_amd64.deb
 ```
 
 Start it from the applications menu or with `coderick-studio`. The program is placed in `/opt/coderick-studio`.
@@ -29,8 +29,8 @@ with a new package.
 ## Archive (.tar.gz)
 
 ```bash
-tar -xzf CodeRickStudio-1.2.2.7-linux-x64.tar.gz
-cd CodeRickStudio-1.2.2.7-linux-x64
+tar -xzf CodeRickStudio-1.2.3.5-linux-x64.tar.gz
+cd CodeRickStudio-1.2.3.5-linux-x64
 ./CodeRickStudio
 ```
 
@@ -50,10 +50,10 @@ sudo apt install libicu74 libssl3t64 libfontconfig1 libasound2t64 libjack-jackd2
 ## Check the download
 
 ```bash
-sha256sum coderick-studio_1.2.2.7_amd64.deb
+sha256sum coderick-studio_1.2.3.5_amd64.deb
 # 5094a599af0b129a431c1856207c014ca4b6c2dc50db980b3bb80cec689d28d5
 
-sha256sum CodeRickStudio-1.2.2.7-linux-x64.tar.gz
+sha256sum CodeRickStudio-1.2.3.5-linux-x64.tar.gz
 # 446a1ef9adcf9d0bc64fa1ad1f4ccb96a4f7ee53074e516e709a79e4d127a79c
 ```
 
