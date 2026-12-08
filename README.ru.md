@@ -2,7 +2,7 @@
 
 [English](README.md) · **Русский** · [Главная страница](https://github.com/Phxc2v/CodeRick-Studio/blob/main/README.ru.md)
 
-**Версия сейчас: 1.2.3.5** (2026-12-05) — Windows 10 / 11, 64-бит.
+**Версия сейчас: 1.2.4.7** (2026-12-08) — Windows 10 / 11, 64-бит.
 
 Дополнения — Хромакей, Озвучка, Чистый звук, Текст с картинки, Скачать видео, FTP, Почта и другие — ставятся из Магазина внутри программы.
 
@@ -10,18 +10,18 @@
 
 | Файл | Что это |
 |---|---|
-| [`CodeRickStudio-1.2.3.5-setup.exe`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-setup.exe) | **Установщик — рекомендуется.** ~146 МБ, ffmpeg внутри. |
-| [`CodeRickStudio-1.2.3.5-setup.exe.sha256`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-setup.exe.sha256) | Контрольная сумма SHA-256 установщика. |
-| [`CodeRickStudio-1.2.3.5-win-x64-portable.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-win-x64-portable.zip) | Переносная версия — распаковать и запустить, ничего не устанавливается. ~120 МБ. |
-| [`CodeRickStudio-1.2.3.5-win-x64-portable.zip.sig`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-win-x64-portable.zip.sig) | Файл подписи переносной версии. |
+| [`CodeRickStudio-1.2.4.7-setup.exe`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe) | **Установщик — рекомендуется.** ~150 МБ, ffmpeg внутри. |
+| [`CodeRickStudio-1.2.4.7-setup.exe.sha256`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe.sha256) | Контрольная сумма SHA-256 установщика. |
+| [`CodeRickStudio-1.2.4.7-win-x64-portable.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-win-x64-portable.zip) | Переносная версия — распаковать и запустить, ничего не устанавливается. ~125 МБ. |
+| [`CodeRickStudio-1.2.4.7-win-x64-portable.zip.sig`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-win-x64-portable.zip.sig) | Файл подписи переносной версии. |
 
-Все файлы и описание выпуска: [v1.2.3.5](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.3.5).
+Все файлы и описание выпуска: [v1.2.4.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.4.7).
 Остальные файлы выпуска (`chunked-latest.json`, `manifest.json`, `files.bin` и другие) программа берёт для своих
 обновлений — скачивать их не нужно.
 
 ## Установка
 
-1. Запустите `CodeRickStudio-1.2.3.5-setup.exe`.
+1. Запустите `CodeRickStudio-1.2.4.7-setup.exe`.
 2. Если Windows покажет *«Система Windows защитила ваш компьютер»* (установщик не подписан цифровой подписью), нажмите
    **Подробнее → Выполнить в любом случае**.
 3. Выберите нужные функции: «Все функции», «Только видео», «Запись экрана и скриншоты», «Только звук» или свой выбор.
@@ -41,11 +41,11 @@
 ## Проверить скачанный файл
 
 ```powershell
-Get-FileHash .\CodeRickStudio-1.2.3.5-setup.exe -Algorithm SHA256
-# 36d789839ec684b1b9bfdc25640306ec33e3fefeec349cfd6fc8d128eeb94285
+Get-FileHash .\CodeRickStudio-1.2.4.7-setup.exe -Algorithm SHA256
+# SHA256-TODO-SETUP
 
-Get-FileHash .\CodeRickStudio-1.2.3.5-win-x64-portable.zip -Algorithm SHA256
-# 35f4e15fbd99d31aca7b00908c640776684535b56d4457c4a57e9ceb239836a4
+Get-FileHash .\CodeRickStudio-1.2.4.7-win-x64-portable.zip -Algorithm SHA256
+# SHA256-TODO-PORTABLE
 ```
 
 ## Требования
