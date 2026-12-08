@@ -42,10 +42,10 @@
 
 ```powershell
 Get-FileHash .\CodeRickStudio-1.2.4.7-setup.exe -Algorithm SHA256
-# SHA256-TODO-SETUP
+# ebab631c037d00a717f70d677d0fe307d085369ed1a4ce25ebd39df04bb1b295
 
 Get-FileHash .\CodeRickStudio-1.2.4.7-win-x64-portable.zip -Algorithm SHA256
-# SHA256-TODO-PORTABLE
+# ac0c906a9fcb0c6404b21a12bc288babb578fda5ad9a7875b931727170739bec
 ```
 
 ## Требования
