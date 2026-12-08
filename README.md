@@ -21,11 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-setup.exe"><b>Download for Windows (setup, ~145 MB)</b></a>
+  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe"><b>Download for Windows (setup, ~150 MB)</b></a>
   &nbsp;·&nbsp;
   <a href="#download">Linux and macOS</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.3.5">All files of 1.2.3.5</a>
+  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.4.7">All files of 1.2.4.7</a>
 </p>
 
 <p align="center">
@@ -50,14 +50,14 @@ the next tool — record the screen, trim it, build a video, translate the subti
 - **Work is not lost.** Markings and projects save themselves after every action; undo (Ctrl+Z) keeps working even
   after a restart.
 
-**Current version: 1.2.3.5** (2026-12-05) — [what's new](#whats-new-in-1235).
+**Current version: 1.2.4.7** (2026-12-08) — [what's new](#whats-new-in-1247).
 
 ---
 
 ## Contents
 
 - [Tools](#tools) — [Video](#video) · [Audio](#audio) · [Screen](#screen) · [Images](#images) · [Text](#text) · [3D](#3d) · [Add-ons from the Store](#add-ons-from-the-store) · [Files and comfort](#files-and-comfort)
-- [What's new in 1.2.3.5](#whats-new-in-1235)
+- [What's new in 1.2.4.7](#whats-new-in-1247)
 - [Screenshots](#screenshots)
 - [Download](#download)
 - [Install and first start](#install-and-first-start)
@@ -204,7 +204,7 @@ own, and only the changed ones are downloaded.
 
 | System | Version | Files |
 |---|---|---|
-| **Windows 10 / 11, 64-bit** | **1.2.3.5** | [Setup](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-setup.exe) (recommended, ~145 MB) · [Portable zip](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-win-x64-portable.zip) (~120 MB) |
+| **Windows 10 / 11, 64-bit** | **1.2.4.7** | [Setup](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe) (recommended, ~150 MB) · [Portable zip](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-win-x64-portable.zip) (~125 MB) |
 | **Linux x64** | **1.2.3.5** | [.deb for Ubuntu 24.04 / Debian 12+](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/coderick-studio_1.2.3.5_amd64.deb) (recommended, ~190 MB) · [.tar.gz for any Linux](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-linux-x64.tar.gz) (~190 MB) |
 | **macOS, Apple Silicon (M1 and newer)** | **1.2.3.5** | [zip with CodeRick Studio.app](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-macos-arm64.zip) (~141 MB) |
 
@@ -219,12 +219,12 @@ Per-platform notes are kept in the branches [`windows`](https://github.com/Phxc2
 
 ### Windows
 
-**Setup (recommended).** Run `CodeRickStudio-1.2.3.5-setup.exe`. It installs into your own user folder, **without
+**Setup (recommended).** Run `CodeRickStudio-1.2.4.7-setup.exe`. It installs into your own user folder, **without
 administrator rights**, puts ffmpeg next to the program and adds a Start menu shortcut (a desktop shortcut is
 optional). It offers "All functions", "Video only", "Screen recording and screenshots", "Sound only" or your own
 choice. The app is removed in Windows *Settings → Apps*.
 
-**Portable zip.** Unpack `CodeRickStudio-1.2.3.5-win-x64-portable.zip` into any folder and start `CodeRickStudio.exe`.
+**Portable zip.** Unpack `CodeRickStudio-1.2.4.7-win-x64-portable.zip` into any folder and start `CodeRickStudio.exe`.
 Keep the `app`, `lang` and `help` folders next to it. At the first start the window "What do you need?" asks which
 functions to set up; what they need (ffmpeg, for example) is downloaded and checked by its checksum.
 
@@ -233,7 +233,7 @@ functions to set up; what they need (ffmpeg, for example) is downloaded and chec
 release page and in the `.sha256` file):
 
 ```powershell
-Get-FileHash .\CodeRickStudio-1.2.3.5-setup.exe -Algorithm SHA256
+Get-FileHash .\CodeRickStudio-1.2.4.7-setup.exe -Algorithm SHA256
 ```
 
 ### Linux
@@ -321,24 +321,30 @@ On a Mac the program shortcuts use ⌘ (⌘S, ⌘Z, ⌘Q).
 
 ---
 
-## What's new in 1.2.3.5
+## What's new in 1.2.4.7
 
 The biggest changes since 1.2.3.5:
 
-- **Editing like in Premiere Pro and DaVinci Resolve.** The same keys for splitting and trimming, coloured markers on the
-  ruler, In and Out points (build only that part), copying and pasting clips.
-- **Linux and macOS:** updates now really install; screen recording, screenshots, hotkeys and voice typing work on more
-  desktops; on a Mac with a Retina screen the whole screen can be selected; permissions stay after updates.
-- **Passwords:** a recovery key for a forgotten master password, «Forgot the master password?» on the lock screen,
-  confirmation with Windows Hello or Touch ID.
-- **Faster model downloads:** a file comes in several parts at once, an interrupted download continues where it stopped.
-- **Mail:** Gmail tells in advance that it needs an app password; a refused Gmail or Outlook sign-in is explained in
-  plain words.
-- **Release or beta:** choosing the other branch says «Switch to the release …» and really installs that branch's build.
-- **Store:** an add-on is offered as an update only when something in it really changed, and the update says what.
-- **Over a hundred fixes** — memory, voice typing, montage, FTP, Passwords, update window and more.
+- **Updates:** one window and one button «Update all» — the program and the add-ons update together, each with its own
+  progress. The window says from which version to which it installs, and after the restart — what was updated. While an
+  update installs, the window shows only its progress, so it cannot be started twice by mistake.
+- **Works on any computer:** the program starts and every function works on a freshly installed Windows 10 / 11 —
+  nothing extra to install. Speech recognition no longer breaks on computers with old Windows components; if something
+  is still missing, one clear hint with a «Download from Microsoft» button.
+- **Two monitors:** a maximised window stays on its own monitor and no longer jumps to the main one.
+- **Passwords:** Windows Hello and the master password window appear only after your click, never by themselves. When
+  the vault locks (by time, by the button, on sleep or a Windows lock), open password windows close and what you typed
+  is kept without the passwords.
+- **More comfortable:** the save window of every tool always shows the progress at the bottom — «Compressing video —
+  62 % · ~0:09 left»; the program's own slim scroll bars everywhere; less memory while you are not using the program;
+  clean text from speech turns «twenty-five» into 25.
+- **Fixes:** a stalled download retries by itself; FTP folder downloads and file editing are more reliable; uninstalling
+  removes everything even when the data folder has non-Latin letters in its name; free space is checked on the drive
+  where the file really goes; correct free space and moving the works folder on Steam Deck.
 
-Full release notes: [v1.2.3.5](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.3.5).
+For Linux and macOS the current version is 1.2.3.5.
+
+Full release notes: [v1.2.4.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.4.7).
 
 ---
 
