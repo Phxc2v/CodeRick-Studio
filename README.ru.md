@@ -2,7 +2,7 @@
 
 [English](README.md) · **Русский** · [Главная страница](https://github.com/Phxc2v/CodeRick-Studio/blob/main/README.ru.md)
 
-**Версия сейчас: 1.2.4.7** (2026-12-08) — Windows 10 / 11, 64-бит.
+**Версия сейчас: 1.2.8.4** (2026-12-28) — Windows 10 / 11, 64-бит.
 
 Дополнения — Хромакей, Озвучка, Чистый звук, Текст с картинки, Скачать видео, FTP, Почта и другие — ставятся из Магазина внутри программы.
 
@@ -10,18 +10,18 @@
 
 | Файл | Что это |
 |---|---|
-| [`CodeRickStudio-1.2.4.7-setup.exe`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe) | **Установщик — рекомендуется.** ~150 МБ, ffmpeg внутри. |
-| [`CodeRickStudio-1.2.4.7-setup.exe.sha256`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe.sha256) | Контрольная сумма SHA-256 установщика. |
-| [`CodeRickStudio-1.2.4.7-win-x64-portable.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-win-x64-portable.zip) | Переносная версия — распаковать и запустить, ничего не устанавливается. ~125 МБ. |
-| [`CodeRickStudio-1.2.4.7-win-x64-portable.zip.sig`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-win-x64-portable.zip.sig) | Файл подписи переносной версии. |
+| [`CodeRickStudio-1.2.8.4-setup.exe`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-setup.exe) | **Установщик — рекомендуется.** ~140 МБ, ffmpeg внутри. |
+| [`CodeRickStudio-1.2.8.4-setup.exe.sha256`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-setup.exe.sha256) | Контрольная сумма SHA-256 установщика. |
+| [`CodeRickStudio-1.2.8.4-win-x64-portable.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-win-x64-portable.zip) | Переносная версия — распаковать и запустить, ничего не устанавливается. ~125 МБ. |
+| [`CodeRickStudio-1.2.8.4-win-x64-portable.zip.sig`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-win-x64-portable.zip.sig) | Файл подписи переносной версии. |
 
-Все файлы и описание выпуска: [v1.2.4.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.4.7).
+Все файлы и описание выпуска: [v1.2.8.4](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.8.4).
 Остальные файлы выпуска (`chunked-latest.json`, `manifest.json`, `files.bin` и другие) программа берёт для своих
 обновлений — скачивать их не нужно.
 
 ## Установка
 
-1. Запустите `CodeRickStudio-1.2.4.7-setup.exe`.
+1. Запустите `CodeRickStudio-1.2.8.4-setup.exe`.
 2. Если Windows покажет *«Система Windows защитила ваш компьютер»* (установщик не подписан цифровой подписью), нажмите
    **Подробнее → Выполнить в любом случае**.
 3. Выберите нужные функции: «Все функции», «Только видео», «Запись экрана и скриншоты», «Только звук» или свой выбор.
@@ -41,11 +41,11 @@
 ## Проверить скачанный файл
 
 ```powershell
-Get-FileHash .\CodeRickStudio-1.2.4.7-setup.exe -Algorithm SHA256
-# ebab631c037d00a717f70d677d0fe307d085369ed1a4ce25ebd39df04bb1b295
+Get-FileHash .\CodeRickStudio-1.2.8.4-setup.exe -Algorithm SHA256
+# 77b733a0bb13dcf44e1684c908af23402977ce37c743f3d3f2ddee729a336f6b
 
-Get-FileHash .\CodeRickStudio-1.2.4.7-win-x64-portable.zip -Algorithm SHA256
-# ac0c906a9fcb0c6404b21a12bc288babb578fda5ad9a7875b931727170739bec
+Get-FileHash .\CodeRickStudio-1.2.8.4-win-x64-portable.zip -Algorithm SHA256
+# a12f674770ff36e5d93189586af765d3bdb0c9e1c879b1cd7e4dd12795ca99aa
 ```
 
 ## Требования
@@ -57,7 +57,7 @@ Get-FileHash .\CodeRickStudio-1.2.4.7-win-x64-portable.zip -Algorithm SHA256
 
 ## Обновления
 
-Установленная программа сама сообщает о новой версии и ставит её только по нажатию (*Настройки → Обновления*, ветки
+Установленная программа сама сообщает о новой версии и ставит её только по нажатию (*Настройки → Программа → Обновления*, ветки
 «Релиз» и «Бета»). Качаются только изменившиеся части, каждое обновление проверяется подписью. Там же любое обновление
 можно откатить: «Вернуться на версию…».
 

@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md) · [Main page](https://github.com/Phxc2v/CodeRick-Studio)
 
-**Current version: 1.2.4.7** (2026-12-08) — Windows 10 / 11, 64-bit.
+**Current version: 1.2.8.4** (2026-12-28) — Windows 10 / 11, 64-bit.
 
 Add-ons such as Chroma key, Voice-over, Clean sound, Text from picture, Download video, FTP and Mail are installed from the Store inside the program.
 
@@ -10,18 +10,18 @@ Add-ons such as Chroma key, Voice-over, Clean sound, Text from picture, Download
 
 | File | What it is |
 |---|---|
-| [`CodeRickStudio-1.2.4.7-setup.exe`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe) | **Setup — recommended.** ~150 MB, ffmpeg inside. |
-| [`CodeRickStudio-1.2.4.7-setup.exe.sha256`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe.sha256) | SHA-256 checksum of the setup. |
-| [`CodeRickStudio-1.2.4.7-win-x64-portable.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-win-x64-portable.zip) | Portable copy — unpack and run, nothing is installed. ~125 MB. |
-| [`CodeRickStudio-1.2.4.7-win-x64-portable.zip.sig`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-win-x64-portable.zip.sig) | Signature file of the portable zip. |
+| [`CodeRickStudio-1.2.8.4-setup.exe`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-setup.exe) | **Setup — recommended.** ~140 MB, ffmpeg inside. |
+| [`CodeRickStudio-1.2.8.4-setup.exe.sha256`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-setup.exe.sha256) | SHA-256 checksum of the setup. |
+| [`CodeRickStudio-1.2.8.4-win-x64-portable.zip`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-win-x64-portable.zip) | Portable copy — unpack and run, nothing is installed. ~125 MB. |
+| [`CodeRickStudio-1.2.8.4-win-x64-portable.zip.sig`](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-win-x64-portable.zip.sig) | Signature file of the portable zip. |
 
-All files and release notes: [v1.2.4.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.4.7).
+All files and release notes: [v1.2.8.4](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.8.4).
 The other files of the release (`chunked-latest.json`, `manifest.json`, `files.bin` and others) are used by the
 program for its updates — there is no need to download them.
 
 ## Install
 
-1. Run `CodeRickStudio-1.2.4.7-setup.exe`.
+1. Run `CodeRickStudio-1.2.8.4-setup.exe`.
 2. If Windows shows *"Windows protected your PC"* (the setup is not code-signed), click **More info → Run anyway**.
 3. Choose the functions you need: "All functions", "Video only", "Screen recording and screenshots", "Sound only" or
    your own choice. You can change it later in *Plugins → "Add or remove functions…"*.
@@ -40,11 +40,11 @@ is downloaded and checked by its checksum.
 ## Check the download
 
 ```powershell
-Get-FileHash .\CodeRickStudio-1.2.4.7-setup.exe -Algorithm SHA256
-# ebab631c037d00a717f70d677d0fe307d085369ed1a4ce25ebd39df04bb1b295
+Get-FileHash .\CodeRickStudio-1.2.8.4-setup.exe -Algorithm SHA256
+# 77b733a0bb13dcf44e1684c908af23402977ce37c743f3d3f2ddee729a336f6b
 
-Get-FileHash .\CodeRickStudio-1.2.4.7-win-x64-portable.zip -Algorithm SHA256
-# ac0c906a9fcb0c6404b21a12bc288babb578fda5ad9a7875b931727170739bec
+Get-FileHash .\CodeRickStudio-1.2.8.4-win-x64-portable.zip -Algorithm SHA256
+# a12f674770ff36e5d93189586af765d3bdb0c9e1c879b1cd7e4dd12795ca99aa
 ```
 
 ## Requirements
@@ -57,7 +57,7 @@ Get-FileHash .\CodeRickStudio-1.2.4.7-win-x64-portable.zip -Algorithm SHA256
 ## Updates
 
 The installed app tells you about a new version by itself and installs it only when you click
-(*Settings → Updates*, channels "Release" and "Beta"). Only the changed parts are downloaded, and every update is
+(*Settings → Program → Updates*, channels "Release" and "Beta"). Only the changed parts are downloaded, and every update is
 checked by its signature. Any update can be rolled back there with "Go back to version…".
 
 ## Where the app keeps its data
