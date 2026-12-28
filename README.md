@@ -21,11 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe"><b>Download for Windows (setup, ~150 MB)</b></a>
+  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-setup.exe"><b>Download for Windows (setup, ~140 MB)</b></a>
   &nbsp;·&nbsp;
   <a href="#download">Linux and macOS</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.4.7">All files of 1.2.4.7</a>
+  <a href="https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.8.4">All files of 1.2.8.4</a>
 </p>
 
 <p align="center">
@@ -45,19 +45,19 @@ the next tool — record the screen, trim it, build a video, translate the subti
   and translation models.
 - **Originals are never touched.** The source file is never overwritten; deleting always goes to the Recycle Bin
   (Trash), after a question.
-- **Full quality.** Screenshots keep every real pixel of the screen as PNG; video trimming can work without
-  re-encoding.
+- **Full quality.** Screenshots keep every real pixel of the screen as PNG; video is cut exactly
+  at your marks.
 - **Work is not lost.** Markings and projects save themselves after every action; undo (Ctrl+Z) keeps working even
   after a restart.
 
-**Current version: 1.2.4.7** (2026-12-08) — [what's new](#whats-new-in-1247).
+**Current version: 1.2.8.4** (2026-12-28) — [what's new](#whats-new-in-1284).
 
 ---
 
 ## Contents
 
 - [Tools](#tools) — [Video](#video) · [Audio](#audio) · [Screen](#screen) · [Images](#images) · [Text](#text) · [3D](#3d) · [Add-ons from the Store](#add-ons-from-the-store) · [Files and comfort](#files-and-comfort)
-- [What's new in 1.2.4.7](#whats-new-in-1247)
+- [What's new in 1.2.8.4](#whats-new-in-1284)
 - [Screenshots](#screenshots)
 - [Download](#download)
 - [Install and first start](#install-and-first-start)
@@ -76,7 +76,7 @@ the next tool — record the screen, trim it, build a video, translate the subti
 | Tool | What it does |
 |---|---|
 | **Video editor** | Build a video from clips, photos, music and titles on tracks: titles, two video tracks, sound and music; a filmstrip and a sound "wave" on clips. Cut with the blade, move and trim clips with the mouse, snapping. Picture-in-picture moved and resized right on the preview. "Cut pauses" removes silence longer than 0.7 s in one action. Four kinds of titles. Export to MP4 with loudness levelling (−14 LUFS for social media, −16 podcasts, −23 TV and more); the project saves itself. |
-| **Trim video** | Remove slips, pauses and everything extra: as many cuts as you like with the mouse on the strip, "Cut marked" / "Keep marked" always on screen. **"Fast, no re-encoding"** — seconds even for an hour-long video, quality unchanged, every audio and subtitle track kept. Automatic pause detection, rotation, aspect ratios 16:9, 9:16 (Shorts / Reels / TikTok), 1:1, volume, fades, your own music that ducks under the voice. Each piece can be saved as a separate video. |
+| **Trim video** | Remove slips, pauses and everything extra: as many cuts as you like with the mouse on the strip, "Cut marked" / "Keep marked" always on screen. **"Find what to cut…"** marks pauses, "er", repeats and phrases started again in a talk, each with the reason — you decide. The video is cut exactly where you marked. Rotation, aspect ratios 16:9, 9:16 (Shorts / Reels / TikTok), 1:1, volume, fades, your own music that ducks under the voice. Each piece can be saved as a separate video. |
 | **Shorts** | Vertical 9:16 videos for Shorts, Reels and TikTok from a long one — one per marked piece or the whole video. The frame follows a face, the mouse pointer of a screen recording, stays in the centre or where you put it; edges cut off or a blurred background. |
 | **Hide area and find secrets** | In Trim video and the Video editor: draw around an address, a password or an e-mail — in the saved video it is covered for good with a mosaic, a blur or a colour, and can follow the place. "Find secrets…" looks through the video by itself and shows addresses, e-mails, phone and card numbers. |
 | **GIF and frames** | A short piece of video as a GIF for a chat or a website: pick the piece on the strip of frames, see it in the player right away; width and frame rate with a hint of the file size. |
@@ -145,7 +145,7 @@ own, and only the changed ones are downloaded.
 | **3D models, QR code, Find duplicates** | The 3D tools, QR codes and the duplicate finder described above. |
 | **Download video** | Videos from YouTube, Rutube, VK Video, TikTok and other sites, with a queue. |
 | **FTP, Mail** | FTP / FTPS / SFTP servers in two panes; several mailboxes with drafts and attachments; passwords stay in "Passwords". |
-| **AI connections, AI assistant** | Connect LM Studio, llama.cpp, Ollama or an internet service with your own key; let an assistant on your computer use the program's tools (off by default, only with an access key). |
+| **Access for AI assistants** | An assistant on your computer uses the program's tools and reads the help of each of them (off by default, only with an access key). |
 
 ### Files and comfort
 
@@ -204,7 +204,7 @@ own, and only the changed ones are downloaded.
 
 | System | Version | Files |
 |---|---|---|
-| **Windows 10 / 11, 64-bit** | **1.2.4.7** | [Setup](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-setup.exe) (recommended, ~150 MB) · [Portable zip](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.4.7/CodeRickStudio-1.2.4.7-win-x64-portable.zip) (~125 MB) |
+| **Windows 10 / 11, 64-bit** | **1.2.8.4** | [Setup](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-setup.exe) (recommended, ~140 MB) · [Portable zip](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.8.4/CodeRickStudio-1.2.8.4-win-x64-portable.zip) (~125 MB) |
 | **Linux x64** | **1.2.3.5** | [.deb for Ubuntu 24.04 / Debian 12+](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/coderick-studio_1.2.3.5_amd64.deb) (recommended, ~190 MB) · [.tar.gz for any Linux](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-linux-x64.tar.gz) (~190 MB) |
 | **macOS, Apple Silicon (M1 and newer)** | **1.2.3.5** | [zip with CodeRick Studio.app](https://github.com/Phxc2v/CodeRick-Studio/releases/download/v1.2.3.5/CodeRickStudio-1.2.3.5-macos-arm64.zip) (~141 MB) |
 
@@ -219,12 +219,12 @@ Per-platform notes are kept in the branches [`windows`](https://github.com/Phxc2
 
 ### Windows
 
-**Setup (recommended).** Run `CodeRickStudio-1.2.4.7-setup.exe`. It installs into your own user folder, **without
+**Setup (recommended).** Run `CodeRickStudio-1.2.8.4-setup.exe`. It installs into your own user folder, **without
 administrator rights**, puts ffmpeg next to the program and adds a Start menu shortcut (a desktop shortcut is
 optional). It offers "All functions", "Video only", "Screen recording and screenshots", "Sound only" or your own
 choice. The app is removed in Windows *Settings → Apps*.
 
-**Portable zip.** Unpack `CodeRickStudio-1.2.4.7-win-x64-portable.zip` into any folder and start `CodeRickStudio.exe`.
+**Portable zip.** Unpack `CodeRickStudio-1.2.8.4-win-x64-portable.zip` into any folder and start `CodeRickStudio.exe`.
 Keep the `app`, `lang` and `help` folders next to it. At the first start the window "What do you need?" asks which
 functions to set up; what they need (ffmpeg, for example) is downloaded and checked by its checksum.
 
@@ -233,7 +233,7 @@ functions to set up; what they need (ffmpeg, for example) is downloaded and chec
 release page and in the `.sha256` file):
 
 ```powershell
-Get-FileHash .\CodeRickStudio-1.2.4.7-setup.exe -Algorithm SHA256
+Get-FileHash .\CodeRickStudio-1.2.8.4-setup.exe -Algorithm SHA256
 ```
 
 ### Linux
@@ -292,12 +292,12 @@ when you ask, in the "Downloads" window with pause and resume.
 
 The app finds out about a new version by itself (a blinking badge in the title) and downloads and installs it only
 when you click — no window pops up in the middle of work. Only the changed parts are downloaded, every update is
-checked by its signature, and your settings and files are not touched. **Settings → Updates** has two channels:
+checked by its signature, and your settings and files are not touched. **Settings → Program → Updates** has two channels:
 
 - **Release** — tested versions (the versions published on this page);
 - **Beta** — new things earlier, for those who want to try them (a bright "BETA" badge in the title).
 
-Any update can be undone: *Settings → Updates → "Go back to version…"*.
+Any update can be undone: *Settings → Program → Updates → "Go back to version…"*.
 
 ---
 
@@ -321,30 +321,31 @@ On a Mac the program shortcuts use ⌘ (⌘S, ⌘Z, ⌘Q).
 
 ---
 
-## What's new in 1.2.4.7
+## What's new in 1.2.8.4
 
-The biggest changes since 1.2.3.5:
+The biggest changes since 1.2.4.7:
 
-- **Updates:** one window and one button «Update all» — the program and the add-ons update together, each with its own
-  progress. The window says from which version to which it installs, and after the restart — what was updated. While an
-  update installs, the window shows only its progress, so it cannot be started twice by mistake.
-- **Works on any computer:** the program starts and every function works on a freshly installed Windows 10 / 11 —
-  nothing extra to install. Speech recognition no longer breaks on computers with old Windows components; if something
-  is still missing, one clear hint with a «Download from Microsoft» button.
-- **Two monitors:** a maximised window stays on its own monitor and no longer jumps to the main one.
-- **Passwords:** Windows Hello and the master password window appear only after your click, never by themselves. When
-  the vault locks (by time, by the button, on sleep or a Windows lock), open password windows close and what you typed
-  is kept without the passwords.
-- **More comfortable:** the save window of every tool always shows the progress at the bottom — «Compressing video —
-  62 % · ~0:09 left»; the program's own slim scroll bars everywhere; less memory while you are not using the program;
-  clean text from speech turns «twenty-five» into 25.
-- **Fixes:** a stalled download retries by itself; FTP folder downloads and file editing are more reliable; uninstalling
-  removes everything even when the data folder has non-Latin letters in its name; free space is checked on the drive
-  where the file really goes; correct free space and moving the works folder on Steam Deck.
+- **Search (Ctrl+K):** at the top of the window it finds tools, actions («cut the first 5 seconds», «remove the noise»),
+  settings and help — with typos, in another keyboard layout, by voice.
+- **Folders in every tool:** works lie in folders and move with the mouse; a selection frame, Ctrl and Shift, then
+  together to the Recycle Bin, to a folder or a star.
+- **Trim video:** «Find what to cut…» finds pauses, «er», repeats and phrases started again in a talk and marks them with
+  the reason; you decide. The marks can be saved to a file.
+- **Montage:** «Shape» — a circle, a rounded window or a TV over the video; «Speed up» — a long wait flies by in seconds
+  with a clock in the corner.
+- **Download video:** YouTube downloads are more reliable, more choices of quality, a folder for each download.
+- **Voice-over:** a full dictionary of Russian stresses and one «My pronunciation list» for the whole program; numbers,
+  dates and English names are read correctly.
+- **Mail:** «All inboxes», your own spam filter, rules, quiet hours, letters without the internet.
+- **Data in the file:** see what is written inside a picture, video, sound or 3D model and remove it without losing
+  quality; «Set the place…» — an address and a caption for ads.
+- **The end of a job:** a sound, a blinking tab and a notice by the clock when a long job is done.
+- **Updates:** what is new in the program and in each add-on is seen both before and after the update; files an antivirus
+  removed come back.
 
 For Linux and macOS the current version is 1.2.3.5.
 
-Full release notes: [v1.2.4.7](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.4.7).
+The full list of changes: [v1.2.8.4](https://github.com/Phxc2v/CodeRick-Studio/releases/tag/v1.2.8.4).
 
 ---
 
@@ -353,8 +354,8 @@ Full release notes: [v1.2.4.7](https://github.com/Phxc2v/CodeRick-Studio/release
 - **F1** anywhere in the app opens help with pictures about whatever is open.
 - Found a bug or have an idea? Open an [issue](https://github.com/Phxc2v/CodeRick-Studio/issues) — in English or
   Russian.
-- If something goes wrong, click **"Save logs"** (in the error window, the app menu or the tray icon menu): a small
-  zip appears on your Desktop. Attach it to the issue — there are no passwords, keys, addresses or your files inside.
+- If something goes wrong, click **"Save logs"** (in the error window, the app menu or the tray icon menu): a folder with a small
+  zip opens. Attach it to the issue — there are no passwords, keys, addresses or your files inside.
 
 ---
 

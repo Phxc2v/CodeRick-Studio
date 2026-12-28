@@ -30,6 +30,7 @@ Parts shipped with the program (inside the `app` folder):
 | TextMateSharp (grammars) | MIT | https://github.com/danipen/TextMateSharp |
 | Oniguruma | BSD 2-Clause | https://github.com/kkos/oniguruma |
 | SharpZipLib | MIT | https://github.com/icsharpcode/SharpZipLib |
+| RUAccent Russian stress dictionary (the full dictionary of 3.2 million stressed forms, ё words and homograph lists; re-stored compactly, words unchanged) | MIT | https://huggingface.co/ruaccent/accentuator |
 | Microsoft.ML.Tokenizers (SentencePiece) | MIT | https://github.com/dotnet/machinelearning |
 | Google.Protobuf | BSD 3-Clause | https://github.com/protocolbuffers/protobuf |
 | SharpGLTF | MIT | https://github.com/vpenades/SharpGLTF |
@@ -47,7 +48,7 @@ Parts shipped with the program (inside the `app` folder):
 | Microsoft.Extensions.AI.Abstractions | MIT | https://github.com/dotnet/extensions |
 
 Inside the «Download video» plugin (`plugins\download\helpers`): yt-dlp, built by us from its published sources
-(release 2026.11.23, unchanged except that self-update is switched off). It is a separate program; the parts below are
+(release 2026.12.12, unchanged except that self-update is switched off). It is a separate program; the parts below are
 packed inside it. Its sources, our patch and the build script are kept with the program's sources.
 
 | Part | Licence | Project page |
@@ -81,18 +82,34 @@ Used when present (not inside this build; the installer will bring an LGPL build
 | FFmpeg (LGPL build) | LGPL 2.1+ | https://ffmpeg.org/legal.html |
 | LAME, Opus, libvpx (inside the macOS FFmpeg build) | LGPL 2.0+ / BSD 3-Clause / BSD 3-Clause | https://lame.sourceforge.io, https://opus-codec.org, https://chromium.googlesource.com/webm/libvpx |
 | DirectML (Microsoft) | Microsoft DirectML licence | https://www.nuget.org/packages/Microsoft.AI.DirectML |
+| Visual C++ runtime 14.44 (Microsoft, Windows: vcruntime140*.dll, msvcp140*.dll, concrt140.dll in app\) | Microsoft Visual Studio licence, Distributable Code | https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files |
 
 The sherpa-onnx library (`sherpa-onnx-c-api.dll`) is our own build of sherpa-onnx 1.12.40 with DirectML from the
 sources kept in the project (`third-party/sherpa-onnx`: sources, pinned archives of the parts above, our patches,
 review); the parts from kaldi-native-fbank to hclust-cpp are compiled into it. `onnxruntime.dll` is Microsoft's ONNX
 Runtime 1.24.4 DirectML build (Microsoft.ML.OnnxRuntime.DirectML), unchanged.
 
+On Linux x64 the sound library `libportaudio.so` is our own build of PortAudio 19.7.0 (ALSA only, without JACK) from
+the sources kept in the project (`third-party/portaudio`). PortAudio licence (MIT-style):
+
+    PortAudio Portable Real-Time Audio Library. Copyright (c) 1999-2006 Ross Bencina and Phil Burk.
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+    documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+    permit persons to whom the Software is furnished to do so, subject to the following conditions:
+    The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+    the Software.
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+    WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+    COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+    OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
 DirectML 1.15.4 (Microsoft.AI.DirectML) is used by the chroma key and speech recognition on the graphics card. The installer puts it into
 `redist\directml` only when the DirectML of Windows is older (Windows 10, early Windows 11); the program otherwise
 takes it from nuget.org itself. It is Microsoft's file, unchanged; its licence (`LICENSE.txt`) and
 `ThirdPartyNotices.txt` lie next to it.
 
-A model that ships with the program (`app\models\safety\nsfw-384.onnx`, unchanged):
+A model that ships with the program (`app\models\safety\nsfw-384.onnx`). Changed by us: the larger weight tensors (outside blocks 0 and 2) are stored in float16 and turned back into float32 before use; the computation is the same:
 
 | Part | Licence | Project page |
 |---|---|---|
